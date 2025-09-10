@@ -1,0 +1,5 @@
+/.env
+/build
+/.vscode
+/build.ps1
+/.venv

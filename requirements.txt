@@ -1,0 +1,8 @@
+requests
+pandas
+python-dotenv
+openpyxl
+pwinput
+certifi
+pyinstaller
+PyJWT==2.8.0
